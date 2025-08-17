@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Navbar</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+
+</head>
+
+<body class="bg-gray-100">
+
+
+    <nav class=" shadow-md bg-purple-800 pt-4 pb-4">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+
+
+                <div class="text-3xl font-bold text-yellow-500"><a href="">PORTFOLIO</a></div>
+
+
+                <div class="hidden md:flex space-x-6">
+                    <a href="./index.html" class="text-gray-100 hover:text-yellow-500">Home</a>
+                    <a href="#about" class="text-gray-100 hover:text-yellow-500">About</a>
+                    <a href="./skill.html" class="text-gray-100 hover:text-yellow-500">Skills</a>
+                    <a href="#" class="text-gray-100 hover:text-yellow-500">Project</a>
+                    <a href="#contact" class="text-gray-100 hover:text-yellow-500">Contact</a>
+                </div>
+
+
+                <div class="md:hidden">
+                    <label for="menu-toggle" class="cursor-pointer text-gray-700 text-2xl">☰</label>
+                </div>
+            </div>
+        </div>
+
+
+        <input type="checkbox" id="menu-toggle" class="peer hidden ">
+
+        <div class="hidden peer-checked:flex md:hidden flex-col items-center px-4 pb-3 space-y-2  ">
+            <a href="./index.html" class="text-gray-700 hover:text-yellow-500">Home</a>
+            <a href="#about" class="text-gray-100 hover:text-yellow-500">About</a>
+            <a href="./skill.html" class="text-gray-100 hover:text-yellow-500">Skills</a>
+            <a href="#" class="text-gray-700 hover:text-yellow-500">Project</a>
+            <a href="#contact" class="text-gray-700 hover:text-yellow-500">Contact</a>
+        </div>
+
+    </nav>
+    <div class="flex justify-center p-6 pt-30 ">
+        <div
+            class="bg-white shadow-lg rounded-2xl p-6 w-full max-w-2xl flex items-center gap-6 hover:scale-105 transition">
+
+            <!-- Left Image Button -->
+            <a href="./media/shoe.mp4" class="flex-shrink-0">
+                <button class="flex-shrink-0">
+                    <img src="./media/shoeee.png" alt="Button Image"
+                        class="w-20 h-20 rounded-lg shadow-lg hover:scale-105 transition cursor-pointer" />
+                </button>
+            </a>
+
+            <!-- Right Content -->
+            <div class="flex flex-col">
+                <h4 class="text-2xl font-bold text-purple-700 mb-2">NOBLEFOOT– Shoe Selling Website</h4>
+                <p class="text-gray-600 font-light">
+                    NOBLEFOOT is a modern and stylish shoe-selling website designed and developed using HTML and CSS.
+                    The project focuses on creating a clean, responsive, and user-friendly interface that highlights
+                    different footwear collections.
+                    The main goal of NOBLEFOOT is to provide users with a smooth browsing experience this project
+                    reflects both creativity and strong fundamentals in front-end web development.
+                </p>
+                 <div class="flex gap-4 md:mt-4">
+                    
+                    <a href="https://github.com/Afsal5997/shoeweb" target="_blank"
+                        class="px-6 py-2 bg-gray-800 text-white font-semibold rounded-4xl shadow hover:bg-gray-900 transition hover:scale-105 transition cursor-pointer">
+                        GitHub
+                    </a>
+
+                 
+                    <a href="https://afsal5997.github.io/shoeweb/" target="_blank"
+                        class="px-6 py-2 bg-purple-600 text-white font-semibold rounded-4xl shadow hover:bg-purple-700 transition hover:scale-105 transition cursor-pointer">
+                        Live Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="flex justify-center p-6">
+        <div
+            class="bg-white shadow-lg rounded-2xl p-6 w-full max-w-2xl flex items-center gap-6 hover:scale-105 transition">
+
+            <!-- Left Image Button -->
+            <a href="./media/resto.mp4" class="flex-shrink-0">
+                <button class="flex-shrink-0">
+                    <img src="./media/restor.png" alt="Button Image"
+                        class="w-20 h-20 rounded-lg shadow-lg hover:scale-105 transition cursor-pointer" />
+                </button>
+            </a>
+
+            <!-- Right Content -->
+            <div class="flex flex-col">
+                <h4 class="text-2xl font-bold text-purple-700 mb-2">STEAKHOUSE – Restaurant Website</h4>
+                <p class="text-gray-600 font-light">
+                    STEAKHOUSE is a visually appealing and modern restaurant website built entirely with HTML and CSS.
+                    The project focuses on delivering a clean and responsive design that highlights the restaurant’s
+                    menu, ambiance, and services in an elegant way.
+                    This project demonstrates strong front-end development skills by blending creativity, design sense,
+                    and technical fundamentals using only HTML and CSS.
+                </p>
+                <div class="flex gap-4 md:mt-4">
+                    
+                    <a href="https://github.com/Afsal5997/restorent" target="_blank"
+                        class="px-6 py-2 bg-gray-800 text-white font-semibold rounded-4xl shadow hover:bg-gray-900 transition hover:scale-105 transition cursor-pointer">
+                        GitHub
+                    </a>
+
+                 
+                    <a href="https://afsal5997.github.io/restorent/" target="_blank"
+                        class="px-6 py-2 bg-purple-600 text-white font-semibold rounded-4xl shadow hover:bg-purple-700 transition hover:scale-105 transition cursor-pointer">
+                        Live Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="flex justify-center p-6">
+        <div
+            class="bg-white shadow-lg rounded-2xl p-6 w-full max-w-2xl flex items-center gap-6 hover:scale-105 transition">
+
+            
+            <a href="./media/event.mp4" class="flex-shrink-0">
+                <button class="flex-shrink-0">
+                    <img src="./media/eventmana.png" alt="Button Image"
+                        class="w-20 h-20 rounded-lg shadow-lg hover:scale-105 transition cursor-pointer" />
+                </button>
+            </a>
+
+            
+            <div class="flex flex-col">
+                <h4 class="text-2xl font-bold text-purple-700 mb-2">MILODIA – Event Management Website</h4>
+                <p class="text-gray-600 font-light">
+                    MILODIA is a creative and modern event management website designed and developed using only HTML and
+                    CSS. The project provides a stylish and responsive layout that showcases event services, upcoming
+                    programs, and booking details in a clean and engaging way.
+                    This project highlights strong front-end development skills, focusing on design precision,
+                    responsiveness, and creativity using pure HTML and CSS.
+                </p>
+                 <div class="flex gap-4 md:mt-4">
+                    
+                    <a href="https://github.com/Afsal5997/eventmanagement" target="_blank"
+                        class="px-6 py-2 bg-gray-800 text-white font-semibold rounded-4xl shadow hover:bg-gray-900 transition hover:scale-105 transition cursor-pointer">
+                        GitHub
+                    </a>
+
+                 
+                    <a href="https://afsal5997.github.io/eventmanagement/" target="_blank"
+                        class="px-6 py-2 bg-purple-600 text-white font-semibold rounded-4xl shadow hover:bg-purple-700 transition hover:scale-105 transition cursor-pointer">
+                        Live Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="flex justify-center p-6">
+        <div
+            class="bg-white shadow-lg rounded-2xl p-6 w-full max-w-2xl flex items-center gap-6 hover:scale-105 transition">
+
+            <!-- Left Image Button -->
+            <a href="./media/clown.mp4" class="flex-shrink-0">
+                <button class="flex-shrink-0">
+                    <img src="./media/cloneee.png" alt="Button Image"
+                        class="w-20 h-20 rounded-lg shadow-lg hover:scale-105 transition cursor-pointer" />
+                </button>
+            </a>
+
+            <!-- Right Content -->
+            <div class="flex flex-col">
+                <h4 class="text-2xl font-bold text-purple-700 mb-2">PALMTREE – Nuts & Dates Selling Website (Clone)</h4>
+                <p class="text-gray-600 font-light">
+                    PALMTREE is a clone project of the original Palmtree website, developed using only HTML and CSS. It
+                    is an e-commerce style website focused on selling nuts, dates, and related products.
+                    The project replicates the clean and professional layout of the original site. With responsive
+                    design and neat styling, PALMTREE provides a simple yet effective shopping interface for users.
+
+                    This project highlights attention to detail and strong front-end skills by recreating a real-world
+                    website layout using pure HTML and CSS.
+                </p>
+                 <div class="flex gap-4 md:mt-4">
+                    
+                    <a href="https://github.com/Afsal5997/palmtree" target="_blank"
+                        class="px-6 py-2 bg-gray-800 text-white font-semibold rounded-4xl shadow hover:bg-gray-900 transition hover:scale-105 transition cursor-pointer">
+                        GitHub
+                    </a>
+
+                 
+                    <a href="https://afsal5997.github.io/palmtree/" target="_blank"
+                        class="px-6 py-2 bg-purple-600 text-white font-semibold rounded-4xl shadow hover:bg-purple-700 transition hover:scale-105 transition cursor-pointer">
+                        Live Website
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="contact" class="bg-gray-100 py-16 px-6">
+        <div class="max-w-6xl mx-auto">
+
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-purple-700 mb-4">Contact Me</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Have a question or want to work together? Drop me a message!
+                </p>
+            </div>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <form class="bg-white shadow-lg rounded-2xl p-8 space-y-6">
+
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Name</label>
+                        <input type="text" placeholder="Your Name" class="w-full border border-gray-300 rounded-lg px-4 py-3 
+                        focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Email</label>
+                        <input type="email" placeholder="Your Email" class="w-full border border-gray-300 rounded-lg px-4 py-3 
+                        focus:outline-none focus:ring-2 focus:ring-purple-500">
+                    </div>
+
+
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-2">Message</label>
+                        <textarea rows="5" placeholder="Your Message" class="w-full border border-gray-300 rounded-lg px-4 py-3 
+                           focus:outline-none focus:ring-2 focus:ring-purple-500"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-purple-600 hover:bg-purple-700 text-white font-semibold 
+                       py-3 rounded-lg shadow-md transition duration-300">
+                        Send Message
+                    </button>
+                </form>
+
+
+                <div class="bg-white shadow-lg rounded-2xl p-8 flex flex-col  space-y-6">
+                    <h3 class="text-2xl font-semibold text-purple-700 ">Get in Touch</h3>
+                    <p class="text-gray-600">
+                        I’d love to hear from you! Whether you have a question about my work, want to collaborate on a
+                        project, or simply wish to connect, feel free to reach out. I’m available through email and
+                        phone, and I always do my best to respond as quickly as possible. You can also connect with me
+                        on social media for updates, ideas, and tech discussions. Let’s build something amazing
+                        together!
+                    </p>
+                    <div class="space-y-4 pt-5">
+                        <p class="text-gray-700"><strong> <i class="fa-solid fa-envelope"></i> Email :</strong>
+                            afsal5997@gmail.com</p>
+                        <p class="text-gray-700"><strong> <i class="fa-solid fa-phone"></i> Phone :</strong> +91
+                            7902794670</p>
+                        <p class="text-gray-700"><strong><i class="fa-solid fa-location-dot"></i> Location :</strong>
+                            Kochi, Kerala, India</p>
+                        <div class="flex justify-center space-x-4 mt-6">
+
+                            <a href="https://www.instagram.com/ig._dot_op/" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-tr from-pink-500 to-yellow-500 text-white 
+            hover:scale-110 hover:rotate-6 hover:shadow-xl hover:shadow-pink-400/50 
+            transition-all duration-300 ease-in-out">
+                                <i class="fab fa-instagram text-xl"></i>
+                            </a>
+
+
+                            <a href="https://facebook.com/" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full bg-blue-600 text-white 
+            hover:scale-110 hover:-rotate-6 hover:shadow-xl hover:shadow-blue-400/50 
+            transition-all duration-300 ease-in-out">
+                                <i class="fab fa-facebook-f text-xl"></i>
+                            </a>
+
+
+                            <a href="https://github.com/Afsal5997" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full bg-gray-800 text-white 
+            hover:scale-110 hover:shadow-xl hover:shadow-gray-500/50 hover:rotate-3
+            transition-all duration-300 ease-in-out">
+                                <i class="fab fa-github text-xl"></i>
+                            </a>
+
+
+                            <a href="https://www.linkedin.com/in/afsal-i/" target="_blank" class="w-12 h-12 flex items-center justify-center rounded-full bg-blue-500 text-white 
+            hover:scale-110 hover:-rotate-3 hover:shadow-xl hover:shadow-blue-400/50 
+            transition-all duration-300 ease-in-out">
+                                <i class="fab fa-linkedin-in text-xl"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+</body>
+
+
+</html>
